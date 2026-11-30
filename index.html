@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>С Днём Рождения, Луиза ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <main class="stage" id="stage" data-slide="0">
+    <div class="rotate-toast" id="rotateToast" role="status" aria-live="polite">
+      <span class="rotate-icon" aria-hidden="true">📱↻</span>
+      <span>Поверни телефон горизонтально — так ещё красивее</span>
+    </div>
+
+    <header class="top-bar">
+      <div class="dots" id="dots" aria-label="Страницы открытки"></div>
+    </header>
+
+    <section class="book-wrap" id="bookWrap">
+      <div class="book-shadow" aria-hidden="true"></div>
+      <div class="book" id="book">
+        <div class="page-underlay" id="pageUnderlay">
+          <img id="underlayImg" src="assets/slides/slide-1.jpg" alt="Следующий слайд" draggable="false">
+        </div>
+
+        <div class="page-leaf" id="pageLeaf">
+          <div class="page-face page-front">
+            <img id="frontImg" src="assets/slides/slide-1.jpg" alt="Слайд открытки" draggable="false">
+            <div class="page-sheen" aria-hidden="true"></div>
+          </div>
+          <div class="page-face page-back" aria-hidden="true">
+            <div class="page-back-pattern"></div>
+          </div>
+          <div class="spine-shadow" aria-hidden="true"></div>
+        </div>
+
+        <!-- Кнопки: на слайде 1 крупные как на макете, на слайдах 2-5 маленькие в укромном углу -->
+        <div class="ui-controls" id="uiControls">
+          <button class="icon-btn btn-music" id="btnMusic" type="button" aria-label="Включить или выключить фоновую музыку" title="Фоновая музыка">
+            <img src="assets/ui/btn-music.png" alt="Музыка" draggable="false">
+            <span class="mute-slash" aria-hidden="true"></span>
+          </button>
+
+          <button class="icon-btn btn-play" id="btnPlay" type="button" aria-label="Слушать поздравление" title="Поздравление">
+            <img src="assets/ui/btn-play.png" alt="Поздравление" draggable="false">
+          </button>
+        </div>
+      </div>
+
+      <div class="sparkles-layer" id="sparkles" aria-hidden="true"></div>
+    </section>
+
+    <footer class="hint" id="hint">Коснись экрана, чтобы перелистнуть</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
